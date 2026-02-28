@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1725.82 820.15">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .cls-1, .cls-3, .cls-7, .cls-4, .cls-8, .cls-5 {
+        stroke: #fff;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-5 {
+        stroke-miterlimit: 5;
+        stroke-width: .22px;
+      }
+
+      .cls-1, .cls-3, .cls-6 {
+        font-size: 144.42px;
+      }
+
+      .cls-1, .cls-7, .cls-5 {
+        fill: #d0d2d3;
+      }
+
+      .cls-2, .cls-4, .cls-5 {
+        font-size: 144.58px;
+      }
+
+      .cls-2, .cls-6 {
+        fill: #6d6e70;
+      }
+
+      .cls-3, .cls-4, .cls-8 {
+        fill: #fff;
+      }
+
+      .cls-7, .cls-8, .cls-9 {
+        fill-rule: evenodd;
+        stroke-miterlimit: 22.93;
+        stroke-width: .75px;
+      }
+
+      .cls-9 {
+        fill: #f48120;
+        stroke: #f48120;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <polygon class="cls-7" points=".8 33.65 411.85 35.95 795.09 779.33 614.35 779.33 .8 33.65"/>
+      <path class="cls-7" d="M1185.85,467.32c-649.47-93.66-76.86-393.26,187.33-380.94C747.78-137.1,291.96,458.05,889.49,476.57c42.15,1.31,305.66-7.92,296.36-9.25Z"/>
+      <g>
+        <text class="cls-1" transform="translate(793.55 638.27) scale(.97 1)"><tspan x="0" y="0">KNOWLEDGE</tspan></text>
+        <text class="cls-5" transform="translate(858.78 765.61) scale(.92 1)"><tspan x="0" y="0">CENTER</tspan></text>
+      </g>
+      <polygon class="cls-8" points="12.58 10.07 423.63 12.38 806.88 755.76 626.14 755.76 12.58 10.07"/>
+      <path class="cls-8" d="M1197.64,443.74c-649.47-93.66-76.86-393.26,187.33-380.94C759.57-160.67,303.74,434.48,901.27,453c42.15,1.31,305.66-7.92,296.37-9.25Z"/>
+      <g>
+        <text class="cls-3" transform="translate(801.41 630.42) scale(.97 1)"><tspan x="0" y="0">KNOWLEDGE</tspan></text>
+        <text class="cls-4" transform="translate(866.64 757.75) scale(.92 1)"><tspan x="0" y="0">CENTER</tspan></text>
+      </g>
+      <polygon class="cls-9" points="23.35 .38 434.4 2.69 817.65 746.07 636.91 746.07 23.35 .38"/>
+      <path class="cls-9" d="M1208.41,434.05c-649.47-93.66-76.86-393.26,187.33-380.94C770.34-170.36,314.51,424.78,912.04,443.3c42.15,1.31,305.66-7.92,296.37-9.25Z"/>
+      <text class="cls-6" transform="translate(804.32 628.58) scale(.97 1)"><tspan x="0" y="0">KNOWLEDGE</tspan></text>
+      <text class="cls-2" transform="translate(869.55 755.92) scale(.92 1)"><tspan x="0" y="0">CENTER</tspan></text>
+    </g>
+  </g>
+</svg>

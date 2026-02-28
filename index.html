@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДИГИТАЛНИ ХЕРОИ - ЕДУКАТИВНА ИГРА</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <div class="logo-container logo-left" style="display: flex;">
+                <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="logo">
+            </div>
+
+            <div class="header-center">
+                <h1>ДИГИТАЛНИ ХЕРОИ</h1>
+                <h2>МОИТЕ ИЗБОРИ ОНЛАЈН</h2>
+                <p class="subtitle">ЕДУКАТИВНА ИГРА</p>
+            </div>
+   
+            <div class="logo-container logo-right" style="display: flex;">
+                <img src="./images/Logo_MKSN.svg" alt="MKSN Logo" class="logo">
+            </div>
+            
+            <!-- Mobile layout - logos in a row -->
+            <div class="mobile-logos" style="display: none;">
+                <div class="logo-container">
+                    <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="logo">
+                </div>
+                <div class="logo-container">
+                    <img src="./images/Logo_MKSN.svg" alt="MKSN Logo" class="logo">
+                </div>
+            </div>
+        </header>
+
+        <div class="content">
+            <!-- This is the first slide (one slide) -->
+            <div id="titleSlideContainer" class="title-slide active">
+                <div id="titleSlide" class="title-slide active">
+                    <!-- Content will be loaded here dynamically -->
+                </div>
+            </div>
+
+            <!-- Introductory Slides (five slides) -->
+            <div id="introSlides" class="educational-slide active">
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="introSlide1Image">
+                        <img src="./images/dh_1_of_5.jpeg" class="image_right" alt="User">
+                    </div>
+                    <div class="educational-text">
+                        <h1 id="introSlide1Title">
+                            <!-- Content will be loaded here dynamically -->
+                        </h1>
+                        <h2 id="introSlide1Subtitle">
+                            <!-- Content will be loaded here dynamically -->
+                        </h2>
+                        <div id="introSlide1Text">
+                            <!-- Content will be loaded here dynamically -->
+                        </div>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="introSlidePrev" class="nav-button" disabled>
+                        ← Претходен
+                    </button>
+                    <div class="slide-counter" id="introSlideCounter">Слајд 1 од 4</div>
+                    <button id="introSlideNext" class="nav-button">
+                        <!-- Content will be loaded here dynamically (Следен →) --->
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 1 Intro -->
+            <div id="level1Intro" class="level-intro-screen active">
+                <div class="header" id="level1IntroHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Цел на нивото:</strong> Да научиш како да препознаеш и да се справиш со основни закани на интернет.</p>
+                    <p>📝 <strong>Содржина:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>4 едукативни слајдови пред квизот</li>
+                        <li>5 реални ситуации од секојдневниот живот на интернет</li>
+                        <li>Прашања за препознавање на ризични ситуации</li>
+                        <li>Научување на безбедни одговори</li>
+                        <li>Максимален резултат: 500 поени</li>
+                    </ul>
+                    <p style="margin-top: 15px;">⚠️ <strong>Важно:</strong> Секоја ситуација има три можни одговори. Избери го најбезбедниот!</p>
+                </div>
+                <button id="startLevel1" class="level-start-button">
+                    Започни го Ниво 1
+                </button>
+            </div>
+
+            <!-- Level 1 Educational Slides -->
+            <div id="level1Slides" class="educational-slide">
+                <div class="header" id="level1SlidesHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level1Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level1Slide1Title"></h1>
+                        <h2 id="level1Slide1Subtitle"></h2>
+                        <p id="level1Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level1SlidePrev" class="nav-button" disabled>
+                        ← Претходен
+                    </button>
+                    <div class="slide-counter" id="level1SlideCounter">Слајд 1 од 4</div>
+                    <button id="level1SlideNext" class="nav-button">
+                        Следен →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 1 Questions -->
+            <div id="level1Questions" class="question-screen">
+                <!-- Level 1 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 1 Completion -->
+            <div id="level1Complete" class="level-complete-screen">
+                <div class="header" id="level1CompleteHeader" style="background-color:#4CAF50; background:linear-gradient(135deg, #4CAF50 0%, #9efd57 100%)">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">🎉 Честитки!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Твојот резултат за Ниво 1:</div>
+                    <div class="level-score-display" id="level1Score">0/500</div>
+                    <div class="level-score-text" id="level1Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>✅ <strong>Успешно го заврши Ниво 1!</strong></p>
+                    <p>Научи како да препознаеш основни закани на интернет и како да реагираш безбедно.</p>
+                    <p>Сега си подготвен/а за следното предизвикување!</p>
+                </div>
+                <button id="continueToLevel2" class="continue-button">
+                    Продолжи на Ниво 2 →
+                </button>
+            </div>
+
+            <!-- Level 2 Intro -->
+            <div id="level2Intro" class="level-intro-screen">
+                <div class="header" id="level2IntroHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Цел на нивото:</strong> Да научиш како да ги заштитиш твоите лични информации на интернет.</p>
+                    <p>📝 <strong>Содржина:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>4 едукативни слајдови пред квизот</li>
+                        <li>Прашање за влечење и спуштање со три категории</li>
+                        <li>4 дополнителни ситуациони прашања</li>
+                        <li>Научување што е безбедно да се споделува</li>
+                        <li>Максимален резултат: 300 поени</li>
+                    </ul>
+                    <p style="margin-top: 15px;">🔐 <strong>Запомни:</strong> Твоите лични информации се твоја сила. Чувај ги како вистински дигитален херој!</p>
+                </div>
+                <button id="startLevel2" class="level-start-button">
+                    Започни го Ниво 2
+                </button>
+            </div>
+
+            <!-- Level 2 Educational Slides -->
+            <div id="level2Slides" class="educational-slide">
+                <div class="header" id="level2SlidesHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level2Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level2Slide1Title"></h1>
+                        <h2 id="level2Slide1Subtitle"></h2>
+                        <p id="level2Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level2SlidePrev" class="nav-button" disabled>
+                        ← Претходен
+                    </button>
+                    <div class="slide-counter" id="level2SlideCounter">Слајд 1 од 4</div>
+                    <button id="level2SlideNext" class="nav-button">
+                        Следен →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 2 Drag & Drop Question -->
+            <div id="level2DragDrop" class="question-screen">
+                <div class="header" id="level2DragDropHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="question-header">
+                    <div class="question-title">Прашање 1: „Што можеш а што не треба да објавуваш на интернет?"</div>
+                    <div class="question-text">
+                        <p>Влечи ги ставките во соодветната кошничка:</p>
+                        <p>🟢 <strong>БЕЗБЕДНО</strong> - Можеш безбедно да ги објавиш</p>
+                        <p>🟠 <strong>РИЗИЧНО</strong> - Внимавај, може да има последици</p>
+                        <p>🔴 <strong>ОПАСНО</strong> - НИКОГАШ не ги објавувај!</p>
+                    </div>
+                </div>
+                
+                <div class="items-pool">
+                    <h3>Влечи ги ставките од овде:</h3>
+                    <div class="pool-items" id="dragItemsPool">
+                        <!-- Drag items will be added here by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="drag-drop-container">
+                    <!-- Safe Basket -->
+                    <div class="drop-basket basket-safe">
+                        <div class="basket-header">🟢 БЕЗБЕДНО</div>
+                        <div class="basket-items" data-category="safe"></div>
+                    </div>
+
+                    <!-- Risky Basket -->
+                    <div class="drop-basket basket-risky">
+                        <div class="basket-header">🟠 РИЗИЧНО</div>
+                        <div class="basket-items" data-category="risky"></div>
+                    </div>
+
+                    <!-- Dangerous Basket -->
+                    <div class="drop-basket basket-dangerous">
+                        <div class="basket-header">🔴 ОПАСНО</div>
+                        <div class="basket-items" data-category="dangerous"></div>
+                    </div>
+                </div>
+
+                <button id="dragDropSubmit" class="submit-button" disabled>
+                    Потврди одговори
+                </button>
+
+                <div class="navigation">
+                    <button id="dragDropPrev" class="nav-button" disabled>
+                        ← Претходно
+                    </button>
+                    
+                    <div class="progress-section">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="dragDropProgress"></div>
+                        </div>
+                        <div class="progress-text">Прашање 1 од 5</div>
+                    </div>
+
+                    <button id="dragDropNext" class="nav-button" disabled>
+                        Следно →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 2 Regular Questions -->
+            <div id="level2Questions" class="question-screen">
+                <!-- Level 2 questions 2-5 will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 2 Completion -->
+            <div id="level2Complete" class="level-complete-screen">
+                <div class="header" id="level2CompleteHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #faa831 0%, #e4921c 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">🏆 Одлично!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Твојот резултат за Ниво 2:</div>
+                    <div class="level-score-display" id="level2Score">0/300</div>
+                    <div class="level-score-text" id="level2Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🔐 <strong>Твоите лични информации се твоја сила.</strong></p>
+                    <p>Сега знаеш што е безбедно да се сподели на интернет и што треба да се чува приватно.</p>
+                    <p>Чувај ги твоите информации како вистински дигитален херој!</p>
+                </div>
+                <button id="continueToLevel3" class="continue-button">
+                    Продолжи на Ниво 3 →
+                </button>
+            </div>
+
+            <!-- Level 3 Intro -->
+            <div id="level3Intro" class="level-intro-screen">
+                <div class="header" id="level3IntroHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Цел на нивото:</strong> Да научиш како да управуваш со својот дигитален отпечаток и да оставаш позитивна трага на интернет.</p>
+                    <p>📝 <strong>Содржина:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>5 прашања за менаџирање на дигиталниот идентитет</li>
+                        <li>Ситуации за размислување пред објавување</li>
+                        <li>Вештини за креирање позитивна онлајн присуство</li>
+                        <li>Максимален резултат: 500 поени</li>
+                    </ul>
+                    <p style="margin-top: 15px;">👣 <strong>Запомни:</strong> Она што го објавуваш денес, може да те следи утре. Биди паметен со својата дигитална трага.</p>
+                </div>
+                <button id="startLevel3" class="level-start-button">
+                    Започни го Ниво 3
+                </button>
+            </div>
+
+            <!-- Level 3 Educational Slides -->
+            <div id="level3Slides" class="educational-slide">
+                <div class="header" id="level3SlidesHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level3Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level3Slide1Title"></h1>
+                        <h2 id="level3Slide1Subtitle"></h2>
+                        <p id="level3Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level3SlidePrev" class="nav-button" disabled>
+                        ← Претходен
+                    </button>
+                    <div class="slide-counter" id="level3SlideCounter">Слајд 1 од 4</div>
+                    <button id="level3SlideNext" class="nav-button">
+                        Следен →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 3 Questions -->
+            <div id="level3Questions" class="question-screen">
+                <!-- Level 3 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 3 Completion -->
+            <div id="level3Complete" class="level-complete-screen">
+                <div class="header" id="level3CompleteHeader" style="background-color:#FF9800;background: linear-gradient(135deg, #0066a1 0%, #56a9d9 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">👣 Одлично!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Твојот резултат за Ниво 3:</div>
+                    <div class="level-score-display" id="level3Score">0/500</div>
+                    <div class="level-score-text" id="level3Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🔵 <strong>Твојот дигитален отпечаток е твоја визитна картичка.</strong></p>
+                    <p>Сега знаеш дека она што го објавуваш денес може да те следи утре.</p>
+                    <p>Биди паметен со својата дигитална трага и оставај позитивен отпечаток!</p>
+                </div>
+                <button id="continueToLevel4" class="continue-button">
+                    Продолжи на Ниво 4 →
+                </button>
+            </div>
+
+            <!-- Level 4 Intro -->
+            <div id="level4Intro" class="level-intro-screen">
+                <div class="header" id="level4IntroHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="level-description">
+                    <p>🎯 <strong>Цел на нивото:</strong> Да научиш како да донесуваш етички одлуки на интернет и да се однесуваш со почит кон другите.</p>
+                    <p>📝 <strong>Содржина:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>5 етички дилеми од секојдневниот интернет живот</li>
+                        <li>Ситуации за размислување за доброто на заедницата</li>
+                        <li>Вештини за одговорно онлајн однесување</li>
+                        <li>Максимален резултат: 500 поени</li>
+                    </ul>
+                    <p style="margin-top: 15px;">⚖️ <strong>Запомни:</strong> Вистинската сила онлајн е во почитта, храброста и одговорноста. Избери да бидеш дигитален херој! 🛡️</p>
+                </div>
+                <button id="startLevel4" class="level-start-button">
+                    Започни го Ниво 4
+                </button>
+            </div>
+
+            <!-- Level 4 Educational Slides -->
+            <div id="level4Slides" class="educational-slide">
+                <div class="header" id="level4SlidesHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <div class="educational-content">
+                    <div class="educational-image-placeholder" id="level4Slide1Image"></div>
+                    <div class="educational-text">
+                        <h1 id="level4Slide1Title"></h1>
+                        <h2 id="level4Slide1Subtitle"></h2>
+                        <p id="level4Slide1Text"></p>
+                    </div>
+                </div>
+                <div class="educational-navigation">
+                    <button id="level4SlidePrev" class="nav-button" disabled>
+                        ← Претходен
+                    </button>
+                    <div class="slide-counter" id="level4SlideCounter">Слајд 1 од 4</div>
+                    <button id="level4SlideNext" class="nav-button">
+                        Следен →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Level 4 Questions -->
+            <div id="level4Questions" class="question-screen">
+                <!-- Level 4 content will be loaded here dynamically -->
+            </div>
+
+            <!-- Level 4 Completion -->
+            <div id="level4Complete" class="level-complete-screen">
+                <div class="header" id="level4CompleteHeader" style="background-color: #d93234; background: linear-gradient(135deg, #d93234 0%, #fb7b7d 100%);">
+                    <!-- Title will be loaded from script.js -->
+                </div>
+                <h2 class="level-complete-title">⚖️ Браво!</h2>
+                <div class="level-score-container">
+                    <div class="level-score-text">Твојот резултат за Ниво 4:</div>
+                    <div class="level-score-display" id="level4Score">0/500</div>
+                    <div class="level-score-text" id="level4Percentage">0%</div>
+                </div>
+                <div class="completion-message">
+                    <p>🛡️ <strong>Избра да бидеш дигитален херој!</strong></p>
+                    <p>Научи дека вистинската сила онлајн е во почитта, храброста и одговорноста.</p>
+                    <p>Твоите етички одлуки прават интернет заедницата подобро место за сите!</p>
+                </div>
+                <button id="continueToFinal" class="continue-button">
+                    Види ги конечните резултати
+                </button>
+            </div>
+
+            <!-- Final Results -->
+            <div id="finalResults" class="final-results-screen">
+                <h2 class="level-complete-title">🎮 Играта заврши!</h2>
+                <div class="final-score-container">
+                    <div class="final-score-text">Вкупен резултат:</div>
+                    <div class="final-score-display" id="finalTotalScore">0/1300</div>
+                    <div class="final-score-text" id="finalTotalPercentage">0%</div>
+                </div>
+                <div class="final-message" id="finalMessage"></div>
+                <button id="restartGame" class="restart-button">
+                    Започни одново
+                </button>
+            </div>
+
+            <!-- Feedback Popup -->
+            <div id="feedbackPopup" class="popup-overlay">
+                <div class="popup-content" id="popupContent">
+                    <div class="popup-header">
+                        <div class="popup-emoji" id="popupEmoji"></div>
+                        <div class="popup-title" id="popupTitle"></div>
+                    </div>
+                    <div class="popup-body">
+                        <div class="popup-feedback" id="popupFeedback"></div>
+                        <div class="popup-points" id="popupPoints"></div>
+                    </div>
+                    <button id="popupCloseButton" class="popup-close-button">
+                        Затвори и продолжи
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <audio id="badAnswerSound" preload="auto">
+            <source src="./sounds/bad_answer.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="goodAnswerSound" preload="auto">
+            <source src="./sounds/good_answer.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="excellentAnswerSound" preload="auto">
+            <source src="./sounds/excellent_answer.mp3" type="audio/mpeg">
+        </audio>
+
+        <div id="congratulationsOverlay" class="congratulations-overlay">
+            <div class="congratulations" id="congratulations">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="https://mksafenet.mk/" target="_blank">
+                        <img src="./images/Logo_MKSN.svg" alt="MKSafeNet Logo" class="footer-logo left-aligned">
+                    </a>
+                    <p class="footer-text">
+                        MKSafeNet - првиот Национален центар за побезбеден интернет во земјата ја трансформира онлајн безбедноста, поставувајќи нов стандард за заштита на децата и младите во дигиталниот простор.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <div class="footer-logos">
+                        <a href="https://knowledge-center.org/" target="_blank">
+                            <img src="./images/logo_CKM.svg" alt="Knowledge Center Logo" class="ckm-logo">
+                        </a>
+                        <img src="./images/logo_EU.png" alt="Co-funded by the European Union" class="eu-logo">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                Center for Knowledge Management © 2025
+            </div>
+        </footer>
+    </div>
+
+    <script src="script_mk.js"></script>
+</body>
+</html>
